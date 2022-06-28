@@ -39,7 +39,7 @@ dependencies between them impedes decoupling the core meta model from libraries 
 
 We can make the following observation that is _not_ considered a problem: A meta model release comes
 with a "standard library" of model elements. This is not unlike a Java release coming with a
-compiler, a runtime system _and_ a the `java.*` standard library packages. It can reasonably be
+compiler, a runtime system _and_ the `java.*` standard library packages. It can reasonably be
 considered an advantage to facilitate authoring models.
 
 ## Problems with the state of the art
