@@ -44,7 +44,7 @@ considered an advantage to facilitate authoring models.
 
 ## Problems with the state of the art
 
-There are two main problems with the current state that need to be solved:
+There are three main problems with the current state that need to be solved:
 
 1. Because the shared model elements are considered a part of the overall BAMM release, their formal
    definition uses facilities that are not available to regular modelers. Concretely, this means
