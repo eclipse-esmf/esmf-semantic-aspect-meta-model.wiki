@@ -1,1 +1,1 @@
-This page is intended to outline & plan the upcoming SAMM features to offer full AAS support
+This page is intended to outline & plan the upcoming SAMM features to offer full AAS support.
