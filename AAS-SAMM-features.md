@@ -1,7 +1,7 @@
 This page is intended to outline & plan the upcoming SAMM features to offer full AAS support.
 
 # Context of AAS SAMM features
-To be written down
+tbd
 
 # Feature list
 
