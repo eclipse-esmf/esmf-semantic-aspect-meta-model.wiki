@@ -11,16 +11,16 @@ tbd
 
 Proposed feature | Reasoning
 -- | --
-Decouple SAMM content from core | Essential feature forfurther development
-AAS Relationship element | Required for AAScompatibilty. Basic featurebeyond AAS
-AAS Reference submodel element | Required for AAScompatibilty.  Basic featurebeyond AAS
-AAS Range submodel element | Required for AAScompatibilty
-AAS MultiLanguage Properties | Required for AAScompatibilty
-AAS Constraint for scalar value sets | Required for AAScompatibilty
-AAS Capability submodel elements | Required for AAScompatibilty
-AAS BasicEvent submodel element | Required for AAScompatibilty
-AAS Blob submodel element | Required for AAScompatibilty
-AAS Entity submodel element | Required for AAScompatibilty
+Decouple SAMM content from core | Essential prerequisite for further development
+AAS Relationship element | Required for AAS compatibilty
+AAS Reference submodel element | Required for AAS compatibilty
+AAS Range submodel element | Required for AAS compatibilty
+AAS MultiLanguage Properties | Required for AAS compatibilty
+AAS Constraint for scalar value sets | Required for AAS compatibilty
+AAS Capability submodel elements | Required for AAS compatibilty
+AAS BasicEvent submodel element | Required for AAS compatibilty
+AAS Blob submodel element | Required for AAS compatibilty
+AAS Entity submodel element | Required for AAS compatibilty
 "anyOf" | Priority unknown
 
 <!--EndFragment-->
