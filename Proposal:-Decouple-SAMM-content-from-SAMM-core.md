@@ -15,7 +15,7 @@ Currently, SAMM comprises the following parts:
   - Textual description
 - Shared Entities and corresponding Properties
   - Formal description
-    - Definitions (SAMM ) - `samm-e:` namespace
+    - Definitions (SAMM) - `samm-e:` namespace
   - Textual description
 - Shared catalog of units, based on UNECE Rec20
   - Formal description
@@ -31,7 +31,7 @@ catalog. Implementations (i.e., in the SDKs) also rely on the structure in that 
 one monolithic artifact that consists of the formal descriptions of both the meta model and the
 shared model elements. The motivation for this structure is three-fold: Firstly, coherent and
 consistent releases are made easy; a user can always be sure that model elements that came with a
-certain SAMMversion match the corresponding meta model version. Secondly, the structure requires no
+certain SAMM version match the corresponding meta model version. Secondly, the structure requires no
 overhead in terms of supporting infrastructure, such as additional git repositories and
 corresponding build scripts that tie a release together. Lastly, the lack of a well-defined
 package/versioning concept that allows the clean definition of bundles or packages and the
@@ -46,7 +46,7 @@ considered an advantage to facilitate authoring models.
 
 There are three main problems with the current state that need to be solved:
 
-1. Because the shared model elements are considered a part of the overall SAMMrelease, their formal
+1. Because the shared model elements are considered a part of the overall SAMM release, their formal
    definition uses facilities that are not available to regular modelers. Concretely, this means
    that the shared model element catalog contains Characteristics (e.g., `samm-c:Quantifiable`) with
    particular attributes (e.g., `samm-c:unit`) and accompanying SHACL shapes that define the
