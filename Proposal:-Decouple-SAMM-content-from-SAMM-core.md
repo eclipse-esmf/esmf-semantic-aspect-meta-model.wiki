@@ -98,7 +98,7 @@ Therefore the following steps should be taken:
    SAMM, thus allowing a model author to define Characteristics such as those in the shared elements
    catalog. A modeler must have the possibility to define Characteristics such as
    `samm-c:Measurement`. Characteristics inheritance must be cleanly specified (see
-   [#148](https://github.com/OpenManufacturingPlatform/sds-bamm-aspect-meta-model/issues/148)) and
+   [[#148](https://github.com/OpenManufacturingPlatform/sds-bamm-aspect-meta-model/issues/148)](https://github.com/eclipse-esmf/esmf-semantic-aspect-meta-model/issues/148)) and
    if it is used in SAMM (as it is currently done, as shown by the Characteristics inheritance tree
    diagram) then it must also be available as a modeling feature.
    
