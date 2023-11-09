@@ -81,11 +81,7 @@ should be no more or less powerful than those that are available for regular mod
 Therefore the following steps should be taken:
 
 1. The SAMM textual documentation should have as inputs _only_ the meta-model related parts and the
-   _formal_ definitions of the shared model elements. In other words, the sections on
-   [Characteristics and
-   Constraints](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/snapshot/characteristics.html)
-   (after the introductory section) and
-   [Entities](https://openmanufacturingplatform.github.io/sds-bamm-aspect-meta-model/bamm-specification/snapshot/entities.html)
+   _formal_ definitions of the shared model elements. In other words, the sections on https://eclipse-esmf.github.io/samm-specification/snapshot/characteristics.html (after the introductory section) and https://eclipse-esmf.github.io/samm-specification/snapshot/entities.html
    should be entirely generated from the respective element definitions. This implies moving
    descriptive text from the currently manually maintained description text into the
    `samm:description`s of the elements. The layouts by the current shared model element sections in
@@ -97,9 +93,7 @@ Therefore the following steps should be taken:
 2. The definition of attributes on Characteristics must be made a first-class modeling primitive in
    SAMM, thus allowing a model author to define Characteristics such as those in the shared elements
    catalog. A modeler must have the possibility to define Characteristics such as
-   `samm-c:Measurement`. Characteristics inheritance must be cleanly specified (see
-   [[#148](https://github.com/OpenManufacturingPlatform/sds-bamm-aspect-meta-model/issues/148)](https://github.com/eclipse-esmf/esmf-semantic-aspect-meta-model/issues/148)) and
-   if it is used in SAMM (as it is currently done, as shown by the Characteristics inheritance tree
+   `samm-c:Measurement`. Characteristics inheritance must be cleanly specified (see https://github.com/eclipse-esmf/esmf-semantic-aspect-meta-model/issues/148 ) and if it is used in SAMM (as it is currently done, as shown by the Characteristics inheritance tree
    diagram) then it must also be available as a modeling feature.
    
 3. It must be possible for a model author to specify the SHACL shape(s) that accompany a
